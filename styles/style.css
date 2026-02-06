@@ -1,0 +1,74 @@
+
+        /* Custom scrollbar for premium feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #181311;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #392c28;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f2460d;
+        }
+
+        /* ===============================
+   HIGH-TECH CYBER BADGE ANIMATION
+   =============================== */
+
+.cyber-badge {
+  position: relative;
+  box-shadow:
+    0 0 12px rgba(242, 70, 13, 0.25),
+    inset 0 0 12px rgba(242, 70, 13, 0.15);
+  animation: badgeGlow 3s infinite ease-in-out;
+}
+
+
+@keyframes textPulse {
+  0%, 100% {
+    text-shadow:
+      0 0 6px rgba(242, 70, 13, 0.4),
+      0 0 12px rgba(242, 70, 13, 0.25);
+  }
+  50% {
+    text-shadow:
+      0 0 10px rgba(242, 70, 13, 0.9),
+      0 0 30px rgba(242, 70, 13, 0.5);
+  }
+}
+
+/* Animated status dot (high-tech radar feel) */
+.cyber-dot {
+  box-shadow:
+    0 0 6px rgba(242, 70, 13, 0.8),
+    0 0 14px rgba(242, 70, 13, 0.6);
+  animation: dotPing 1.6s infinite ease-in-out;
+}
+
+@keyframes dotPing {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.4);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.8);
+    opacity: 0.6;
+  }
+}
+
+@media (min-width: 1024px) {
+    .lg\:text-2xl {
+        font-size: 1.25rem;
+        line-height: 2rem;
+    }
+}
